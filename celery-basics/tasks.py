@@ -14,4 +14,7 @@ def send_email(email: str):
 
     print(f"Email sent to {email}")
 
-    return "Email sent successfully"
+    return {
+        "status": "success",
+        "email": email
+    }
