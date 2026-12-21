@@ -4,6 +4,7 @@
 
 from tasks import send_email
 
+import time
 
 # .delay() sends the task to the configured broker.
 result = send_email.delay("test@example.com")
@@ -28,3 +29,6 @@ if result.successful():
 
 else:
     print("Task Failed!")
+
+
+
