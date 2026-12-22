@@ -1,0 +1,17 @@
+Multiple Celery tasks – execute multiple jobs.
+
+
+
+Task retries – automatically retry failed jobs.
+
+
+
+Task expiration and time limits – control execution.
+
+
+
+Task routing and multiple queues – distribute jobs to different workers.
+
+
+
+Celery Beat – schedule recurring tasks.
