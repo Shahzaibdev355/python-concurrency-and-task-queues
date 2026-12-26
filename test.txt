@@ -1,8 +1,8 @@
 
 
+remaining: 
+Idempotency and duplicate task prevention.
 
+Monitoring workers with Flower.
 
-
-
-
-Celery Beat – schedule recurring tasks.
+Task prioritization and rate limiting.
